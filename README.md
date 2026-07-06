@@ -1,4 +1,4 @@
-<img width="3975" height="10028" alt="image" src="https://github.com/user-attachments/assets/029305bc-8fb6-4f63-a3fc-7779a67fd293" /># ConversorArquivos
+ConversorArquivos
 Repositório voltado para o sistema Conversor de Arquivos
 
 Contamos com os seguintes recursos:
